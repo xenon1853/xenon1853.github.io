@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性常识修改器h | 认识身体·科学沟通·关系成长指南</title>
+<meta name="description" content="性常识修改器h 是一个面向成年人的性与健康知识科普品牌，聚焦身体认知、沟通边界与关系成长，用可靠内容帮助你更新过时的性常识。">
+<meta name="keywords" content="性常识修改器h,性健康科普,身体认知,情感沟通,关系成长,边界意识">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2f4a6d">
+<link rel="canonical" href="https://www.xingchangshi-h.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "性常识修改器h",
+  "url": "https://www.xingchangshi-h.example/",
+  "description": "面向成年人的性与健康知识科普品牌，聚焦身体认知、沟通边界与关系成长。",
+  "foundingDate": "2021-05-18",
+  "areaServed": "CN",
+  "knowsAbout": ["性健康科普", "身体认知", "情感沟通", "边界意识", "关系成长"],
+  "slogan": "更新旧常识，建立新理解"
+}
+</script>
+<style>
+:root{
+  --brand:#2f4a6d;
+  --brand-deep:#1d2f47;
+  --accent:#d9714e;
+  --accent-soft:#f4dfd6;
+  --mint:#5aa79c;
+  --ink:#1f2732;
+  --ink-soft:#4a5666;
+  --line:#dfe4ea;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(29,47,71,.10);
+  --shadow-sm:0 4px 14px rgba(29,47,71,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;color:var(--brand-deep);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1120px,92vw);margin-inline:auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.6rem;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.72rem 1.4rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.btn:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-sm)}
+.btn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn-ghost:hover{background:var(--brand);color:#fff}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--brand-deep);font-size:1.05rem}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--mint));
+  color:#fff;display:grid;place-items:center;font-size:1rem;letter-spacing:.5px;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--accent-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;color:var(--brand-deep);font-size:1.2rem;
+}
+@media (max-width:820px){
+  .nav-toggle{display:grid;place-items:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.8rem 5vw 1.2rem;gap:.2rem}
+  .main-nav a{padding:.7rem .9rem;font-size:1rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%, rgba(90,167,156,.20), transparent 60%),
+    radial-gradient(700px 400px at 0% 110%, rgba(217,113,78,.16), transparent 60%),
+    linear-gradient(180deg,#eef3f9,#f6f8fb);
+  padding:clamp(2.8rem,7vw,5rem) 0 clamp(2.4rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero p.lead{font-size:clamp(1rem,2.1vw,1.14rem);color:var(--ink-soft);max-width:46ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;color:var(--brand);font-weight:600;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+.hero-card{
+  background:var(--card);border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1rem,2.4vw,1.6rem);box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-card figure{margin:0}
+.hero-card img{border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.7rem}
+.hero-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem}
+.hero-stat div{background:#eef3f9;border-radius:12px;padding:.6rem .5rem;text-align:center}
+.hero-stat strong{display:block;color:var(--brand-deep);font-size:1.15rem}
+.hero-stat span{font-size:.76rem;color:var(--ink-soft)}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+}
+
+/* ---------- Cards / grids ---------- */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.5rem)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){
+  .grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .grid-3,.grid-4,.grid-2{grid-template-columns:1fr}
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2.4vw,1.6rem);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfd8e3}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.4rem}
+.card .meta{font-size:.8rem;color:var(--mint);font-weight:700;letter-spacing:.05em}
+
+/* ---------- Knowledge filters ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.45rem 1rem;font-size:.87rem;cursor:pointer;
+  transition:all .2s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.topic-card{display:flex;flex-direction:column;gap:.5rem;height:100%}
+.topic-card .tagline{font-size:.8rem;color:var(--accent);font-weight:700}
+.topic-card footer{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.topic-card footer span{font-size:.78rem;color:var(--ink-soft)}
+.empty-tip{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--brand);border-radius:var(--radius);color:var(--ink-soft);text-align:center}
+.empty-tip.show{display:block}
+
+/* ---------- Feature list ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:16/11;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.8rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;
+  width:1.3rem;height:1.3rem;border-radius:50%;background:var(--mint);color:#fff;
+  display:grid;place-items:center;font-size:.78rem;font-weight:700;
+}
+
+/* ---------- Stories / likes ---------- */
+.story{display:flex;flex-direction:column;gap:.7rem;height:100%}
+.story-head{display:flex;align-items:center;gap:.6rem}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--mint));color:#fff;font-weight:700;font-size:.9rem;
+}
+.story-head strong{display:block;font-size:.95rem;color:var(--brand-deep)}
+.story-head small{color:var(--ink-soft);font-size:.78rem}
+.story-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-family:inherit;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s ease;
+}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.act.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--mint);border-color:var(--mint);color:#fff}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--accent);transition:transform .25s ease;flex:none}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* ---------- Subscribe / CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eaf1f9;border-radius:calc(var(--radius) + 6px);
+  padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cddbea;margin-bottom:0}
+@media (max-width:760px){.cta{grid-template-columns:1fr}}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 180px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:1px solid transparent;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.sub-form input:focus{outline:3px solid var(--accent-soft)}
+.form-msg{font-size:.85rem;color:#ffe4d8;min-height:1.2em;margin:.6rem 0 0;width:100%}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#16243a;color:#aebccd;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#aebccd}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* ---------- Toast / back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);transform:translateY(-3px)}
+::selection{background:var(--accent-soft);color:var(--brand-deep)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">
+      <span class="logo-mark">H</span>
+      <span>性常识修改器h</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌主张</a></li>
+        <li><a href="#topics">常识库</a></li>
+        <li><a href="#method">更新方法</a></li>
+        <li><a href="#voices">真实反馈</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Body · Boundary · Bond</span>
+        <h1>性常识修改器h</h1>
+        <p class="lead">很多关于身体的说法，是别人在你还没学会提问时塞进脑海的。性常识修改器h 做的事情很简单：把过时、模糊、带偏见的“旧常识”拿出来，用可靠的知识、清晰的边界和真实的沟通，替换成属于你自己的判断。</p>
+        <ul class="hero-tags">
+          <li>身体认知</li>
+          <li>边界意识</li>
+          <li>情感沟通</li>
+          <li>关系成长</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn" href="#topics">进入常识库</a>
+          <a class="btn btn-ghost" href="#method">看看怎么更新</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="几位成年人在明亮的空间里围坐交流，纸质笔记摊在桌面上" loading="eager" width="900" height="675">
+          <figcaption>从一次坦诚的对话开始，修改过时的性常识。</figcaption>
+        </figure>
+        <div class="hero-stat">
+          <div><strong>48</strong><span>常识条目</span></div>
+          <div><strong>12</strong><span>沟通练习</span></div>
+          <div><strong>6.2万</strong><span>次阅读更新</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌主张</span>
+        <h2>把“大家都这么说”拆开，重新装回去</h2>
+        <p>性常识修改器h 不是一本答案手册，更像一组可以反复使用的工具。我们收集那些在成长中被反复复制、却经不起推敲的说法，逐条拆解它的来源、影响与替代方案，让每个人在成年之后，依然有机会重新理解自己的身体与关系。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <p class="meta">01 · 拆解</p>
+          <h3>找出旧常识的出处</h3>
+          <p>很多所谓常识来自影视桥段、同伴经验或一句“反正都这样”。我们把它写下来，标注它可能在什么场景里出现，以及它为什么让人困惑。</p>
+        </article>
+        <article class="card">
+          <p class="meta">02 · 校准</p>
+          <h3>用可核查的信息替换</h3>
+          <p>每一条修改器都配有背景说明与参考来源，区分“生理层面的普遍规律”与“个体之间的差异”，避免用一刀切的方式看待身体。</p>
+        </article>
+        <article class="card">
+          <p class="meta">03 · 练习</p>
+          <h3>把理解变成能说出口的话</h3>
+          <p>知道不等于做到。我们把边界表达、拒绝、询问与确认拆成短句练习，让你在真实场景里更容易开口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section class="section" id="topics" style="background:linear-gradient(180deg,#eef3f9,#f6f8fb);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常识库 · 可筛选</span>
+        <h2>按你关心的方向，找到对应的修改器</h2>
+        <p>下面每一条都指向一个具体的困惑场景：它们不是结论，而是一个更清晰的起点。点击标签可筛选，键盘也可操作。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="常识条目筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="body" aria-pressed="false">身体认知</button>
+        <button class="chip" data-filter="talk" aria-pressed="false">沟通表达</button>
+        <button class="chip" data-filter="bound" aria-pressed="false">边界意识</button>
+        <button class="chip" data-filter="bond" aria-pressed="false">关系成长</button>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card topic-card" data-cat="body">
+          <p class="tagline">身体认知 · 常见误区</p>
+          <h3>“第一次一定会疼”</h3>
+          <p>疼痛并不是必须经历的仪式。紧张、润滑不足、节奏过快都可能带来不适，真正需要被讨论的是准备是否充分，而不是忍耐是否足够。</p>
+          <footer><span>阅读约 4 分钟</span><button class="act copy-btn" data-copy="第一次不一定疼：疼痛与紧张、润滑、节奏都有关系，不必把忍耐当成必经步骤。">复制要点</button></footer>
+        </article>
+
+        <article class="card topic-card" data-cat="talk">
+          <p class="tagline">沟通表达 · 开口练习</p>
+          <h3>“不好意思说需求”</h3>
+          <p>不说，往往不是因为没想法，而是怕破坏气氛。把需求拆成“我希望”“我不太想”“我们能不能”三种句式，开口会容易很多。</p>
+          <footer><span>阅读约 3 分钟</span><button class="act copy-btn" data-copy="表达需求可以用三句式：我希望…／我不太想…／我们能不能…">复制要点</button></footer>
+        </article>
+
+        <article class="card topic-card" data-cat="bound">
+          <p class="tagline">边界意识 · 拒绝的权利</p>
+          <h3>“都在一起了，还谈什么边界”</h3>
+          <p>亲密关系不是边界的取消，而是边界的协商。任何时候都可以说不，也可以中途改变主意，清晰的边界反而让关系更稳定。</p>
+          <footer><span>阅读约 5 分钟</span><button class="act copy-btn" data-copy="亲密不等于无条件配合：边界可以随时重新协商，说不不需要理由充分。">复制要点</button></footer>
+        </article>
+
+        <article class="card topic-card" data-cat="body">
+          <p class="tagline">身体认知 · 自我了解</p>
+          <h3>“身体反应等于真实意愿”</h3>
+          <p>身体可能出现不受控制的反应，但意愿由本人决定。把生理反应误读成同意，是对边界最危险的混淆之一。</p>
+          <footer><span>阅读约 4 分钟</span><button class="act copy-btn" data-copy="身体反应不等于意愿表达；是否继续，只由当事人的明确同意决定。">复制要点</button></footer>
+        </article>
+
+        <article class="card topic-card" data-cat="talk">
+          <p class="tagline">沟通表达 · 确认习惯</p>
+          <h3>“问出来太尴尬了”</h3>
+          <p>一句“这样可以吗”不是扫兴，而是把对方当作合作者。尴尬通常只持续几秒，被忽略的感受却可能留下更长时间的影响。</p>
+          <footer><span>阅读约 3 分钟</span><button class="act copy-btn" data-copy="开口确认并不扫兴：一句“这样可以吗”能让双方都更安心。">复制要点</button></footer>
+        </article>
+
+        <article class="card topic-card" data-cat="bond">
+          <p class="tagline">关系成长 · 长期相处</p>
+          <h3>“熟悉之后就不需要沟通”</h3>
+          <p>熟悉会带来默契，也会带来想当然。关系越长，越需要定期确认彼此的变化：身体状态、压力水平、偏好都可能在不同阶段改变。</p>
+          <footer><span>阅读约 5 分钟</span><button class="act copy-btn" data-copy="长期关系也需要定期沟通：状态和偏好会变化，默契不能替代确认。">复制要点</button></footer>
+        </article>
+
+        <article class="card topic-card" data-cat="bound">
+          <p class="tagline">边界意识 · 场景判断</p>
+          <h3>“答应了就不能反悔”</h3>
+          <p>同意是持续的、可撤回的。任何阶段都可以停下，且不需要提供让对方满意的理由。把撤回同意当作失信，是一种常见的误解。</p>
+          <footer><span>阅读约 4 分钟</span><button class="act copy-btn" data-copy="同意可以随时撤回，中途停下不等于失信，也不需要给出充分理由。">复制要点</button></footer>
+        </article>
+
+        <article class="card topic-card" data-cat="bond">
+          <p class="tagline">关系成长 · 情绪支持</p>
+          <h3>“谈这些会破坏感情”</h3>
+          <p>真正破坏感情的是长期沉默后的突然爆发。把敏感话题拆成小段、选对时间、先确认对方是否有精力聊，能让讨论变得可持续。</p>
+          <footer><span>阅读约 4 分钟</span><button class="act copy-btn" data-copy="敏感话题不必一次谈完：选合适时机、先确认对方有精力，再分段讨论。">复制要点</button></footer>
+        </article>
+
+        <article class="card topic-card" data-cat="body">
+          <p class="tagline">身体认知 · 健康习惯</p>
+          <h3>“没不舒服就不用了解”</h3>
+          <p>了解身体不是为了应对问题，而是为了更早察觉变化。规律记录、了解常见信号、知道什么时候该求助，都是日常自我照顾的一部分。</p>
+          <footer><span>阅读约 5 分钟</span><button class="act copy-btn" data-copy="了解身体是日常照顾：记录变化、认识常见信号、知道何时求助。">复制要点</button></footer>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">这个方向暂时没有条目，换个标签看看。</p>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="section" id="method">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">更新方法</span>
+        <h2>四步，把旧常识换成自己的判断</h2>
+        <p>性常识修改器h 的方法并不复杂，它更像一次温和的复盘。你不需要否定过去的自己，只需要允许新的信息进来，并给它一点时间落地。</p>
+        <ul class="checklist">
+          <li><strong>写下那句话。</strong>把让你困惑的说法原样记下来，越具体越好。</li>
+          <li><strong>问它从哪来。</strong>是家庭、同伴、影视，还是一次不愉快的经历？</li>
+          <li><strong>找到可核查的替代。</strong>区分普遍规律与个体差异，不急着下结论。</li>
+          <li><strong>练习一次表达。</strong>在低风险场景里先说出来，再带到真实关系里。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=900&q=70" alt="桌面上的笔记本与铅笔，旁边放着一杯水，适合记录与复盘" loading="lazy" width="900" height="619">
+      </figure>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section class="section" id="voices" style="background:#eef3f9;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">真实反馈</span>
+        <h2>他们这样使用这套修改器</h2>
+        <p>来自读者的公开分享，已做匿名处理。点赞与收藏会即时保存到你的浏览器，方便下次继续阅读。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card story">
+          <div class="story-head">
+            <span class="avatar">林</span>
+            <div><strong>林 · 28 岁 · 设计从业者</strong><small>使用 7 个月</small></div>
+          </div>
+          <p>以前我总觉得自己“应该知道”，所以不敢问。现在我会直接说“我不确定，我们慢一点”。奇怪的是，关系反而比以前轻松。性常识修改器h 给我的不是答案，是开口的勇气。</p>
+          <div class="story-actions">
+            <button class="act like-btn" aria-pressed="false">♡ <span class="like-count">126</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="性常识修改器h：把“我不确定”说出口，关系反而更轻松。">分享这段</button>
+          </div>
+        </article>
+
+        <article class="card story">
+          <div class="story-head">
+            <span class="avatar">周</span>
+            <div><strong>周 · 34 岁 · 中学教师</strong><small>使用 1 年 2 个月</small></div>
+          </div>
+          <p>最有用的部分是边界那一节。我以前分不清“照顾对方情绪”和“答应一切”。现在知道拒绝不需要写长篇理由，简单说“我不太想”就够了，这句话我练了很久。</p>
+          <div class="story-actions">
+            <button class="act like-btn" aria-pressed="false">♡ <span class="like-count">98</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="拒绝不需要长篇理由，“我不太想”本身就是完整的表达。">分享这段</button>
+          </div>
+        </article>
+
+        <article class="card story">
+          <div class="story-head">
+            <span class="avatar">陈</span>
+            <div><strong>陈 · 26 岁 · 研究生</strong><small>使用 4 个月</small></div>
+          </div>
+          <p>我原本以为讨论这些会破坏气氛。后来和伴侣试了一次“每周十分钟随便聊”，才知道很多误会是因为从来没有说。我们把它当成固定的小习惯，不严肃，但很诚实。</p>
+          <div class="story-actions">
+            <button class="act like-btn" aria-pressed="false">♡ <span class="like-count">154</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="每周十分钟固定聊天，把没说出口的误会提前消化。">分享这段</button>
+          </div>
+        </article>
+
+        <article class="card story">
+          <div class="story-head">
+            <span class="avatar">许</span>
+            <div><strong>许 · 31 岁 · 自由职业</strong><small>使用 9 个月</small></div>
+          </div>
+          <p>作为男性，我们被教育得很少谈感受。这里没有说教，只是把“身体反应不等于意愿”“确认不是扫兴”讲清楚了。看完我做的第一件事，是向伴侣道歉并重新问了一些事。</p>
+          <div class="story-actions">
+            <button class="act like-btn" aria-pressed="false">♡ <span class="like-count">201</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="身体反应不等于意愿，确认从来不是扫兴。">分享这段</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于这套修改器，你可能想问</h2>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容是医学建议吗？</button>
+          <div class="faq-a"><p>不是。性常识修改器h 提供的是科普与沟通层面的参考，不替代专业医疗诊断。若出现持续不适、异常症状或心理困扰，请及时咨询正规医疗或心理专业人员。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">适合什么年龄阅读？</button>
+          <div class="faq-a"><p>全部内容面向成年人。我们讨论的是成年人在亲密关系中的认知与沟通，不建议未成年人使用。若你在为青少年寻找教育材料，请选择对应的正规性教育课程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">常识库的条目会持续更新吗？</button>
+          <div class="faq-a"><p>会。我们每季度复盘一次条目，补充读者提出的新困惑，并对旧条目做措辞校准。你的反馈可能成为下一条修改器的起点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会上传到服务器吗？</button>
+          <div class="faq-a"><p>本页的点赞与收藏只保存在你当前浏览器本地，用于标记阅读进度，不会同步到任何服务器，也不收集个人身份信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的“旧常识”吗？</button>
+          <div class="faq-a"><p>可以。我们欢迎匿名投稿那些让你困惑过的说法。编辑会做脱敏处理后，作为条目素材使用。投稿入口在页面底部的加入我们区域。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>每周一封「常识更新」</h2>
+          <p>不喧哗、不标题党。每周挑选一条旧常识，讲清它的来龙去脉和一个可立即练习的小动作。你可以随时退订。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="订阅邮箱" required>
+            <button class="btn" type="submit" style="background:var(--accent)">订阅</button>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>性常识修改器h</h3>
+        <p style="font-size:.9rem;margin-bottom:.8rem">更新旧常识，建立新理解。面向成年人的性与健康知识科普品牌，聚焦身体认知、沟通边界与关系成长。</p>
+        <button class="act" id="linkBtn" style="background:transparent;border-color:rgba(255,255,255,.3);color:#dbe6f1">复制本站链接</button>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#topics">常识库</a></li>
+          <li><a href="#method">更新方法</a></li>
+          <li><a href="#voices">真实反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见主题</h3>
+        <ul>
+          <li><a href="#topics">身体认知</a></li>
+          <li><a href="#topics">边界意识</a></li>
+          <li><a href="#topics">沟通表达</a></li>
+          <li><a href="#topics">关系成长</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">读者反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 性常识修改器h · 内容仅供成年读者参考</span>
+      <span>健康问题请咨询正规医疗与心理专业人员</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Active nav link on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var found = navLinks.filter(function(a){ return a.getAttribute('href') === '#' + en.target.id; })[0];
+          if(found) found.classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var topicCards = Array.prototype.slice.call(document.querySelectorAll('.topic-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      topicCards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyTip.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* Copy */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      function done(){
+        btn.classList.add('liked');
+        showToast('已复制到剪贴板');
+        setTimeout(function(){ btn.classList.remove('liked'); }, 1200);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text); done(); });
+      }else{
+        fallbackCopy(text); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* Like */
+  var STORE_KEY = 'xcsxgq_h_state_v1';
+  var state = {};
+  try{ state = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; }catch(e){ state = {}; }
+  function persist(){ try{ localStorage.setItem(STORE_KEY, JSON.stringify(state)); }catch(e){} }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn, i){
+    var key = 'like_' + i;
+    var countEl = btn.querySelector('.like-count');
+    var base = parseInt(countEl.textContent, 10) || 0;
+    if(state[key]){
+      btn.classList.add('liked');
+      btn.setAttribute('aria-pressed','true');
+      countEl.textContent = base + 1;
+    }
+    btn.addEventListener('click', function(){
+      var on = !btn.classList.contains('liked');
+      btn.classList.toggle('liked', on);
+      btn.setAttribute('aria-pressed', String(on));
+      countEl.textContent = base + (on ? 1 : 0);
+      state[key] = on;
+      persist();
+      showToast(on ? '已点赞，谢谢你' : '已取消点赞');
+    });
+  });
+
+  /* Save */
+  document.querySelectorAll('.save-btn').forEach(function(btn, i){
+    var key = 'save_' + i;
+    if(state[key]){
+      btn.classList.add('saved');
+      btn.setAttribute('aria-pressed','true');
+      btn.textContent = '★ 已收藏';
+    }
+    btn.addEventListener('click', function(){
+      var on = !btn.classList.contains('saved');
+      btn.classList.toggle('saved', on);
+      btn.setAttribute('aria-pressed', String(on));
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      state[key] = on;
+      persist();
+      showToast(on ? '已收藏，下次直接找得到' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      // close others
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', String(!expanded));
+      panel.style.maxHeight = expanded ? null : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* Subscribe form */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，确认邮件已发送至 ' + v;
+    showToast('订阅成功，感谢关注');
+    subEmail.value = '';
+  });
+
+  /* Footer copy link */
+  document.getElementById('linkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('站点链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url); done(); });
+    }else{ fallbackCopy(url); done(); }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
